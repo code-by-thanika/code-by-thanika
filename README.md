@@ -1,192 +1,192 @@
-\<!--   GITHUB PROFILE README   Name: Thanika S   Theme: Black & Blue Professional   Repository: code-by-thanika -->
-
-\<!-- ANIMATED HEADER -->
+\<!-- ================= PROFILE HEADER ================= -->
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123B73,100:00BFFF&height=220&section=header&text=THANIKA%20S&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Designer%20%7C%20Creative%20Thinker&descSize=17&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,50:123B73,100:00BFFF\&height=220\&section=header\&text=THANIKA%20S\&fontSize=55\&fontColor=FFFFFF\&fontAlignY=38\&desc=Developer%20%7C%20Designer%20%7C%20Creative%20Thinker\&descSize=17\&descAlignY=58\&animation=fadeIn)" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,25:005bea,55:00c6fb,80:7f00ff,100\:ff00cc&text=THANIKA%20S&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Designer%20%7C%20Creative%20Thinker&descSize=18&descAlignY=60&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:050816,25:005bea,55:00c6fb,80:7f00ff,100\:ff00cc\&text=THANIKA%20S\&fontSize=60\&fontColor=ffffff\&fontAlignY=38\&desc=Developer%20%7C%20Designer%20%7C%20Creative%20Thinker\&descSize=18\&descAlignY=60\&animation=twinkling)" width="100%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Hello+World!+%F0%9F%91%8B;Software+Developer+%F0%9F%92%BB;UI%2FUX+Designer+%F0%9F%8E%A8;AI+%26+Cloud+Computing+Enthusiast+%E2%98%81%EF%B8%8F;Turning+Ideas+Into+Reality+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=650\&lines=Hello+World!+%F0%9F%91%8B;Software+Developer+%F0%9F%92%BB;UI%2FUX+Designer+%F0%9F%8E%A8;AI+%26+Cloud+Computing+Enthusiast+%E2%98%81%EF%B8%8F;Turning+Ideas+Into+Reality+%F0%9F%9A%80)" alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=800&color=00C6FF&center=true&vCenter=true&width=650&lines=Hello+World!+%F0%9F%91%8B;Creative+Developer+%F0%9F%92%BB;UI%2FUX+Designer+%F0%9F%8E%A8;AI+%26+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;Dream+%E2%80%A2+Learn+%E2%80%A2+Build+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=23\&duration=2500\&pause=800\&color=00C6FF\&center=true\&vCenter=true\&width=650\&lines=Hello+World!+%F0%9F%91%8B;Creative+Developer+%F0%9F%92%BB;UI%2FUX+Designer+%F0%9F%8E%A8;AI+%26+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;Dream+%E2%80%A2+Learn+%E2%80%A2+Build+%F0%9F%9A%80)" />
 
 \<br/>
 
-\<a href="[https://github.com/code-by-thanika](https://github.com/code-by-thanika)"> \<img src="[https://komarev.com/ghpvc/?username=code-by-thanika&style=for-the-badge&color=007BFF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=code-by-thanika\&style=for-the-badge\&color=007BFF\&label=PROFILE+VIEWS)" /> \</a>
+\<img src="[https://komarev.com/ghpvc/?username=code-by-thanika&label=PROFILE%20VISITORS&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=code-by-thanika\&label=PROFILE%20VISITORS\&color=blueviolet\&style=for-the-badge)"/>
 
 \</div>
 
 ---
 
-## 👋 About Me
+\<!-- ================= ABOUT ME ================= -->
 
-\<img align="right" alt="Coding Animation" width="300" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
+## 💫 About Me
 
-Hi! I'm **Thanika S**, a passionate B.Tech Information Technology student who loves building creative and meaningful digital experiences.
+\<img align="right" width="290" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)"/>
 
-- 💻 Interested in Software Development.
-- 🎨 Passionate about UI/UX Design.
-- 🤖 Exploring Artificial Intelligence.
-- ☁️ Learning Cloud Computing.
-- 🚀 Building innovative real-world projects.
-- 🌱 Always learning and improving my technical skills.
-- 🤝 Interested in collaboration and open-source contributions.
+Hi! I'm **Thanika S** 👋
+
+A passionate B.Tech Information Technology student who enjoys transforming ideas into creative digital experiences.
+
+- 💻 Software Development
+- 🎨 UI/UX Design
+- 🤖 Artificial Intelligence
+- ☁️ Cloud Computing
+- 🚀 Building real-world projects
+- 🌱 Learning new technologies
+- 🤝 Interested in collaboration
 
 \<br clear="right"/>
 
 ---
 
-## 💻 Technical Skills
+\<!-- ================= SKILLS ================= -->
 
-### Programming Languages
+## ⚡ Tech Stack & Skills
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=python,java,js](https://skillicons.dev/icons?i=python,java,js)" />
+### 💻 Programming Languages
+
+\<p> \<img src="[https://skillicons.dev/icons?i=python,java,js&theme=dark](https://skillicons.dev/icons?i=python,java,js\&theme=dark)"/> \</p>
+
+### 🌐 Web Development
+
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark](https://skillicons.dev/icons?i=html,css,react,nodejs\&theme=dark)"/> \</p>
+
+### ☁️ Database & Cloud
+
+\<p> \<img src="[https://skillicons.dev/icons?i=mongodb,firebase&theme=dark](https://skillicons.dev/icons?i=mongodb,firebase\&theme=dark)"/> \</p>
+
+### 🛠️ Tools & Platforms
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma\&theme=dark)"/>
 \</p>
 
-### Web Development
+### 🧠 Core Knowledge
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs](https://skillicons.dev/icons?i=html,css,react,nodejs)" />
-\</p>
 
-### Database & Cloud
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=mongodb,firebase](https://skillicons.dev/icons?i=mongodb,firebase)" /> \</p>
+\
 
-### Tools & Platforms
-
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma](https://skillicons.dev/icons?i=git,github,vscode,figma)" />
-\</p>
-
-### Core Concepts
-
-- Data Structures
-- Cloud Fundamentals
-- Object-Oriented Programming
-- UI/UX Design
-- Artificial Intelligence Fundamentals
 
 ---
+
+\<!-- ================= PROJECTS ================= -->
 
 ## 🚀 Featured Projects
 
 \<table>
 \<tr>
-\<td width="50%">
+\<td width="50%" valign="top">
 
-### 🧠 Brain Boost Hub
+\<h3>🧠 Brain Boost Hub\</h3>
 
-An interactive learning platform featuring quizzes, puzzles, and educational tools.
+Interactive learning platform featuring quizzes, puzzles and educational tools.
 
-**Technologies:** HTML, CSS, JavaScript
+\<img src="[https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML-E34F26?style=flat-square\&logo=html5\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS-1572B6?style=flat-square\&logo=css3\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)"/>
 
-\</td> \<td width="50%">
+\</td> \<td width="50%" valign="top">
 
-### 🔨 BidNova
+\<h3>🔨 BidNova\</h3>
 
-An online auction platform designed to provide an interactive bidding experience.
+Online auction platform designed for an interactive bidding experience.
 
-**Technologies:** HTML, CSS, JavaScript
+\<img src="[https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML-E34F26?style=flat-square\&logo=html5\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS-1572B6?style=flat-square\&logo=css3\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)"/>
 
-\</td> \</tr>
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-\<tr> \<td width="50%">
+\<h3>🛡️ TruthGuard AI\</h3>
 
-### 🛡️ TruthGuard AI
+AI-powered platform designed to detect misleading information.
 
-An AI-powered platform designed to identify misleading information and support information verification.
+\<a href="[https://guard-truth-ai.lovable.app/detect](https://guard-truth-ai.lovable.app/detect)">🔗 View Live Project\</a>
 
-**Project:** [View Live](https://guard-truth-ai.lovable.app/detect)
+\</td> \<td width="50%" valign="top">
 
-\</td> \<td width="50%">
+\<h3>💰 FinWise Pro\</h3>
 
-### 💰 FinWise Pro
+Personal finance tracker with AI chatbot, expense categories, charts and monthly insights.
 
-A personal finance tracking platform with an AI chatbot, expense categories, charts, and monthly insights.
+\<a href="[https://finwise-tracker-esgz.vercel.app/](https://finwise-tracker-esgz.vercel.app/)">🔗 View Live Project\</a>
 
-**Project:** [View Live](https://finwise-tracker-esgz.vercel.app/)
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-\</td> \</tr>
+\<h3>🌐 CampusNexus\</h3>
 
-\<tr> \<td width="50%">
+Campus resource sharing, xerox delivery and college event management platform.
 
-### 🌐 CampusNexus
+\<a href="[https://github.com/code-by-thanika/CampusNexus](https://github.com/code-by-thanika/CampusNexus)">🔗 GitHub Repository\</a>
 
-A campus platform for resource sharing, xerox delivery, college events, and event registration.
+\</td> \<td width="50%" valign="top">
 
-**Repository:** [View on GitHub](https://github.com/code-by-thanika/CampusNexus)
+\<h3>🧘 MindSpace\</h3>
 
-\</td> \<td width="50%">
+Universal mental wellness platform with mood tracking, journaling and emotional support.
 
-### 🛒 GentleCart Commerce
+\<a href="[https://mindcare-haven.vercel.app/](https://mindcare-haven.vercel.app/)">🔗 View Live Project\</a>
 
-An e-commerce project focused on a smooth and user-friendly shopping experience.
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-\</td> \</tr>
+\<h3>🛒 GentleCart Commerce\</h3>
 
-\<tr> \<td width="50%">
+E-commerce platform designed to provide a smooth and user-friendly shopping experience.
 
-### 🧘 MindSpace
+\</td>
+\<td width="50%" valign="top">
 
-A universal mental wellness platform with mood tracking, journaling, and emotional support features.
+\<h3>🌍 Tourism Website\</h3>
 
-**Project:** [View Live](https://mindcare-haven.vercel.app/)
+Travel website designed to showcase destinations and improve the browsing experience.
 
-\</td> \<td width="50%">
+\<a href="[https://tourism-dlan.vercel.app/](https://tourism-dlan.vercel.app/)">🔗 View Live Project\</a>
 
-### 🌍 Tourism Website
-
-A tourism website designed to showcase travel destinations and improve the browsing experience.
-
-**Project:** [View Live](https://tourism-dlan.vercel.app/)
-
-\</td> \</tr> \</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 📊 GitHub Statistics
+\<!-- ================= GITHUB STATS ================= -->
+
+## 📊 GitHub Analytics
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=code-by-thanika&show_icons=true&count_private=true&hide_border=true&bg_color=050816&title_color=00BFFF&icon_color=00BFFF&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=code-by-thanika\&show_icons=true\&count_private=true\&hide_border=true\&bg_color=050816\&title_color=00BFFF\&icon_color=00BFFF\&text_color=FFFFFF\&rank_icon=github)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=code-by-thanika&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=code-by-thanika\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=code-by-thanika&layout=compact&hide_border=true&bg_color=050816&title_color=00BFFF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=code-by-thanika\&layout=compact\&hide_border=true\&bg_color=050816\&title_color=00BFFF\&text_color=FFFFFF)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=code-by-thanika&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=code-by-thanika\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
 
 \<br/>\<br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=code-by-thanika&theme=transparent&hide_border=true&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF&sideLabels=FFFFFF&dates=AAAAAA](https://streak-stats.demolab.com?user=code-by-thanika\&theme=transparent\&hide_border=true\&ring=00BFFF\&fire=00BFFF\&currStreakLabel=00BFFF\&sideLabels=FFFFFF\&dates=AAAAAA)" />
+\<img width="75%" src="[https://streak-stats.demolab.com?user=code-by-thanika&theme=tokyonight&hide_border=true&ring=00C6FF&fire=FF00CC&currStreakLabel=00C6FF](https://streak-stats.demolab.com?user=code-by-thanika\&theme=tokyonight\&hide_border=true\&ring=00C6FF\&fire=FF00CC\&currStreakLabel=00C6FF)"/>
 
 \</div>
 
 ---
 
-## 📈 Contribution Activity
+## 📈 Contribution Graph
 
 \<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=code-by-thanika&bg_color=050816&color=00BFFF&line=007BFF&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=code-by-thanika\&bg_color=050816\&color=00BFFF\&line=007BFF\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=code-by-thanika&bg_color=1a1b27&color=70a5fd&line=00c6ff&point=bf91f3&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=code-by-thanika\&bg_color=1a1b27\&color=70a5fd\&line=00c6ff\&point=bf91f3\&area=true\&hide_border=true)" width="100%"/>
 
 \</div>
 
 ---
 
-## 🏆 GitHub Achievements
+## 🏆 GitHub Trophies
 
 \<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=code-by-thanika&theme=algolia&no-frame=true&no-bg=true&margin-w=5&row=1](https://github-profile-trophy.vercel.app/?username=code-by-thanika\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=5\&row=1)" width="100%" />
+\<img src="[https://github-profile-trophy.vercel.app/?username=code-by-thanika&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4](https://github-profile-trophy.vercel.app/?username=code-by-thanika\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&column=4)"/>
 
 \</div>
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Let's Connect
 
 \<div align="center">
 
-\<a href="[https://www.linkedin.com/in/thanika-senthilkumar-49075a327](https://www.linkedin.com/in/thanika-senthilkumar-49075a327)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+\<a href="[https://www.linkedin.com/in/thanika-senthilkumar-49075a327](https://www.linkedin.com/in/thanika-senthilkumar-49075a327)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-\<a href="[https://github.com/code-by-thanika](https://github.com/code-by-thanika)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+\<a href="[https://github.com/code-by-thanika](https://github.com/code-by-thanika)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
 \</div>
 
@@ -194,10 +194,10 @@ A tourism website designed to showcase travel destinations and improve the brows
 
 \<div align="center">
 
-### 💙 Thanks for visiting my GitHub profile!
+### 💙 Dream. Learn. Build. Repeat.
 
-**"Code. Create. Innovate. Repeat."**
+**Thanks for visiting my profile!**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:123B73,100:050816&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00BFFF,50:123B73,100:050816\&height=110\&section=footer)" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0\:ff00cc,30:7f00ff,65:00c6fb,100:005bea&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0\:ff00cc,30:7f00ff,65:00c6fb,100:005bea\&section=footer)" width="100%"/>
 
 \</div>
